@@ -10,8 +10,8 @@ Team Arasyn · 3rd Place Winner · NASA Space Apps Challenge · Challenge: *Disc
 
 Works best in Chrome or Edge on a computer. It requires an internet connection the first time to load the 3D library, and may take a few seconds on initial load.
 
-![Space Museum Screenshot 1](screenshot)
-![Space Museum Screenshot 2](screenshot)
+![Space Museum Screenshot 1](screenshot/screenshot1.jpg)
+![Space Museum Screenshot 2](screenshot/screenshot2.jpg)
 ## What it is
 
 Space Museum is a 3D museum that runs in the browser. Visitors board a spaceship cockpit, fly to the Moon or Mars, and step out to walk, run and jump in real lunar or Martian gravity, with Earth hanging in the lunar sky.
