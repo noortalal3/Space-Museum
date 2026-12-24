@@ -10,11 +10,7 @@ Team Arasyn · 3rd Place Winner · NASA Space Apps Challenge · Challenge: *Disc
 
 Works best in Chrome or Edge on a computer. It requires an internet connection the first time to load the 3D library, and may take a few seconds on initial load.
 
-![Space Museum Screenshot 1](one.png)
-![Space Museum Screenshot 2](two.png)
-![Space Museum Screenshot 3](Three.png)
-![Space Museum Screenshot 4](Four.png)
-![Space Museum Screenshot 5](five.png)
+![Space Museum Screenshot 1](screenshot.png)
 
 ## What it is
 
